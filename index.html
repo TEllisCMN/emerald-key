@@ -135,6 +135,13 @@
   }
   .mark span { color: var(--accent); }
   .top-right { margin-left: auto; display: flex; align-items: center; gap: 0.5rem; }
+  .top-nav { display: none; gap: 1.25rem; margin-left: 1.5rem; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
+  .top-nav a { color: var(--muted); text-decoration: none; }
+  .top-nav a:hover { color: var(--accent); }
+  @media (min-width: 52rem) { .top-nav { display: flex; } }
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 4.5rem; }
+  .band-head strong { color: var(--text); font-weight: 650; }
 
   .btn {
     display: inline-flex; align-items: center; gap: 0.5rem;
@@ -284,6 +291,12 @@
 <header class="top">
   <div class="wrap top-inner">
     <div class="mark">Emerald<span>&nbsp;Key</span></div>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#night">A night</a>
+      <a href="#play">What to do</a>
+      <a href="#roadmap">Status</a>
+      <a href="#roles">Roles</a>
+    </nav>
     <div class="top-right">
       <button class="btn btn-quiet" id="theme" type="button" aria-label="Switch colour theme">Theme</button>
       <a class="btn btn-solid" href="https://discord.gg/EWwrJ9XWaw">Join the Discord</a>
@@ -315,7 +328,7 @@
 
       <div class="record" aria-label="Example character record">
         <div class="record-head">
-          <span>Emerald Key &mdash; Police Terminal</span>
+          <span>Emerald Key &middot; Police Terminal</span>
           <span>REC&nbsp;0041</span>
         </div>
         <dl class="record-body">
@@ -323,7 +336,7 @@
           <div class="row"><dt>Legal name</dt><dd><span class="redacted">&nbsp;not introduced&nbsp;</span></dd></div>
           <div class="row"><dt>Wanted for</dt><dd><span class="chip chip-warn">Armed robbery</span></dd></div>
           <div class="row"><dt>Licences</dt><dd>Driving &middot; <span class="chip chip-ok">Valid</span></dd></div>
-          <div class="row"><dt>Vehicle</dt><dd>KEY&nbsp;4471 &mdash; last seen parked</dd></div>
+          <div class="row"><dt>Vehicle</dt><dd>KEY&nbsp;4471, last seen parked</dd></div>
         </dl>
         <p class="record-foot">
           An officer sees the alias. The legal name appears only if that person introduced
@@ -348,7 +361,7 @@
     <div class="scene">
       <div class="beat">
         <time>20:04</time>
-        <p>You clock on at the station. <strong>Being a police officer is a shift, not a slot</strong> &mdash; off duty you are a civilian like anyone else, and the armoury knows the difference.</p>
+        <p>You clock on at the station. <strong>Being a police officer is a shift, not a slot.</strong> Off duty you are a civilian like anyone else, and the armoury knows the difference.</p>
       </div>
       <div class="beat">
         <time>20:31</time>
@@ -356,7 +369,7 @@
       </div>
       <div class="beat">
         <time>21:15</time>
-        <p>You stop a car with the right plate. The terminal gives you an alias and an outstanding charge &mdash; <strong>not a name.</strong> Getting that takes an actual conversation.</p>
+        <p>You stop a car with the right plate. The terminal gives you an alias and an outstanding charge, <strong>not a name.</strong> Getting that takes an actual conversation.</p>
       </div>
       <div class="beat">
         <time>21:40</time>
@@ -373,7 +386,7 @@
   <section class="band wrap">
     <div class="band-head">
       <p class="eyebrow">The rules that change how people behave</p>
-      <h2>Five decisions you will feel</h2>
+      <h2>Six decisions you will feel</h2>
     </div>
 
     <div class="cols cols-3">
@@ -395,7 +408,7 @@
       <div class="item">
         <span class="tag">Access</span>
         <h3>Locks are obstacles, not ownership</h3>
-        <p>A key can be lost, lifted or handed over. A stolen one still works &mdash; which is the point, and the risk.</p>
+        <p>A key can be lost, lifted or handed over. A stolen one still works. That is the point, and the risk.</p>
       </div>
       <div class="item">
         <span class="tag">Authority</span>
@@ -410,15 +423,47 @@
     </div>
   </section>
 
+  <!-- WHAT THERE IS TO DO. The loop, in player terms. -->
+  <section class="band wrap" id="play">
+    <div class="band-head">
+      <p class="eyebrow">Earn it, spend it, risk it</p>
+      <h2>What there is to do</h2>
+      <p>
+        A life server lives or dies on whether an evening has something in it. This is the
+        loop we are building toward. The status board below says honestly which parts are
+        running and which are still being tested.
+      </p>
+    </div>
+
+    <div class="cols cols-3">
+      <div class="item">
+        <span class="tag">Earn</span>
+        <h3>Work that is actually work</h3>
+        <p>Delivery runs from a job board. Mining with a real pickaxe on veins that run dry. Farming, fishing, and a distillery in your own house. Your trade is a choice, and it opens doors other trades do not.</p>
+      </div>
+      <div class="item">
+        <span class="tag">Spend</span>
+        <h3>Things that are yours</h3>
+        <p>Buy a car you can see in 3D before you pay, in the paint you picked. Dress your character in a clothing store where you try things on first. Buy a house, furnish it, and lock your things inside.</p>
+      </div>
+      <div class="item">
+        <span class="tag">Risk</span>
+        <h3>Ways to lose it all</h3>
+        <p>A casino with real machines. Time trials against the clock and each other. An auction house that settles while you sleep. A gang with a shared account and a hideout the police can raid.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- WHERE IT IS. Honest status + real roadmap. -->
   <section class="band wrap" id="roadmap">
     <div class="band-head">
-      <p class="eyebrow">Updated 14 September 2026</p>
+      <p class="eyebrow">Updated 23 September 2026</p>
       <h2>Where the server actually is</h2>
       <p>
         We are in open development and we would rather tell you the truth than sell you a
-        finished server that does not exist yet. Here is what runs today, what is being
-        built this week, and what is queued behind it.
+        finished server that does not exist yet. <strong>Running now</strong> means people
+        have played it on the live server. <strong>Being tested</strong> means it is built
+        and on the server, and we need players to find what is wrong with it.
       </p>
     </div>
 
@@ -429,25 +474,33 @@
           <span class="phase-state s-live">Playable</span>
         </div>
         <ul>
-          <li>Characters that persist &mdash; position, gear, money, inventory</li>
+          <li>Characters that persist: where you logged out, your gear, your money, your inventory</li>
           <li>Multiple characters per account, each with its own life and reputation</li>
           <li>Aliases, introductions, and nametags that respect both</li>
           <li>Police work: identification, wanted records, arrest and jail</li>
           <li>Banking, ATMs, bank cards, and robbery worth the risk</li>
           <li>Shops, a carried inventory with real weight, and a death briefcase</li>
+          <li>A car dealership, plates, keys, a garage, and cars that log off with you and come back on the same spot</li>
           <li>Emergency lights and sirens, and our own medical system</li>
         </ul>
       </div>
 
       <div class="phase">
         <div class="phase-top">
-          <span class="phase-name">In the workshop</span>
-          <span class="phase-state s-now">This week</span>
+          <span class="phase-name">Being tested</span>
+          <span class="phase-state s-now">On the server now</span>
         </div>
         <ul>
-          <li>Owning vehicles: buying, plates, a garage, keys and locks</li>
-          <li>Keycards with tiers &mdash; and stolen ones that still open the door</li>
-          <li>Licences you can lose, with points that expire</li>
+          <li>3D dealership: turn the car around before you buy it, and choose its paint</li>
+          <li>Clothing store with a try-on: see it on your character, then decide</li>
+          <li>Cars remember their paint and their damage, down to a flat tyre</li>
+          <li>Houses with storage, locks, a break-in alarm, and furniture</li>
+          <li>Gangs with ranks, a shared bank account, and a hideout</li>
+          <li>Casino: slots, roulette and blackjack on real animated machines</li>
+          <li>Auction house, crafting, a distillery, fishing, and bars to sell in</li>
+          <li>Shooting range where you earn your firearms licence</li>
+          <li>Racing time trials, and vehicle tuning that genuinely changes the car</li>
+          <li>Mining and farming, with a real pickaxe and crops that need watering</li>
         </ul>
       </div>
 
@@ -457,9 +510,9 @@
           <span class="phase-state s-next">Next</span>
         </div>
         <ul>
-          <li>Housing: a door of your own, storage, and somewhere to spawn</li>
-          <li>Jobs with actual work in them, not just a wage for clocking on</li>
-          <li>Lockpicking and hotwiring, so a locked car is a challenge not a wall</li>
+          <li>A paint shop, so you can repaint a car you already own</li>
+          <li>Race tracks laid out on the island's real roads</li>
+          <li>Bank robbery: the vault, the alarm, and the response</li>
           <li>Phones, companies, and an island government worth running</li>
         </ul>
       </div>
@@ -507,7 +560,7 @@
 </main>
 
 <footer class="wrap">
-  <span>Emerald Key &mdash; Arma 3 roleplay</span>
+  <span>Emerald Key &middot; Arma 3 roleplay</span>
   <span><a href="https://discord.gg/EWwrJ9XWaw">discord.gg/EWwrJ9XWaw</a></span>
   <span class="foot-right">Not affiliated with Bohemia Interactive</span>
 </footer>
