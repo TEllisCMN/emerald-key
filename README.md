@@ -43,9 +43,10 @@ what is only designed. ★Update it as things ship. A recruitment page that over
 server is worse than one that undersells it. Players notice the gap on day one, and the
 honesty is part of the pitch.
 
-★**Three tiers, and what each one promises:**
+★**Four tiers, and what each one promises:**
 - **Running now**: people have played it on the live server.
 - **Being tested**: built and on the server, but not yet proven in play.
+- **Built, not switched on**: written and checked, not on the server, played by nobody.
 - **Queued**: designed, not built.
 
 ★Move a line up a tier only when it has actually been played. And **no em dashes** anywhere

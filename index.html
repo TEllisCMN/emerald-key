@@ -253,6 +253,7 @@
   }
   .s-live    { color: var(--accent); }
   .s-now     { color: var(--accent-2); }
+  .s-built   { color: var(--text); }
   .s-next    { color: var(--muted); }
   .phase ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; color: var(--muted); font-size: 0.9375rem; }
   .phase li::marker { color: var(--rule-hard); }
@@ -457,13 +458,15 @@
   <!-- WHERE IT IS. Honest status + real roadmap. -->
   <section class="band wrap" id="roadmap">
     <div class="band-head">
-      <p class="eyebrow">Updated 23 September 2026</p>
+      <p class="eyebrow">Updated 24 December 2026</p>
       <h2>Where the server actually is</h2>
       <p>
         We are in open development and we would rather tell you the truth than sell you a
         finished server that does not exist yet. <strong>Running now</strong> means people
         have played it on the live server. <strong>Being tested</strong> means it is built
         and on the server, and we need players to find what is wrong with it.
+        <strong>Built, not switched on</strong> means the work is written and checked, but nobody
+        has played it yet.
       </p>
     </div>
 
@@ -506,6 +509,22 @@
 
       <div class="phase">
         <div class="phase-top">
+          <span class="phase-name">Built, not switched on</span>
+          <span class="phase-state s-built">Coming to testing</span>
+        </div>
+        <ul>
+          <li>Every menu and the on-screen display redrawn in one Emerald Key style, with our own item pictures</li>
+          <li>A phone: texts that wait for you, contacts, emergency calls, and a public feed</li>
+          <li>Fires that spread, fire engines with a real hose, and hydrants to keep the water coming</li>
+          <li>Fuel as an island supply: paid pumps, an oil trade, and a tanker everybody can see arrive</li>
+          <li>A licence counter, plus dealers for boats, aircraft, police and EMS</li>
+          <li>Masks and helmets that hide who you are, and a lab trade that can go badly wrong</li>
+          <li>Stronger protection for your money and items when the server is busy</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="phase-top">
           <span class="phase-name">Queued</span>
           <span class="phase-state s-next">Next</span>
         </div>
@@ -513,7 +532,8 @@
           <li>A paint shop, so you can repaint a car you already own</li>
           <li>Race tracks laid out on the island's real roads</li>
           <li>Bank robbery: the vault, the alarm, and the response</li>
-          <li>Phones, companies, and an island government worth running</li>
+          <li>Voice calls on the phone</li>
+          <li>Companies, and an island government worth running</li>
         </ul>
       </div>
     </div>
